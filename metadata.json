@@ -1,0 +1,7 @@
+{
+  "name": "DATA Interim - Agence de Recrutement & Intérim",
+  "description": "Partenaire de confiance pour le recrutement, l'intérim et la mise à disposition de personnel au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
